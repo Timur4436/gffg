@@ -1,0 +1,1315 @@
+local Mango_hub = Instance.new("ScreenGui")
+Mango_hub.Name = "Mango hub"
+Mango_hub.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+Mango_hub.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+
+local Script = Instance.new("Script")
+Script.Name = "Script"
+
+Script.Parent = Mango_hub
+
+local Frame23 = Instance.new("Frame")
+Frame23.Name = "Frame23"
+Frame23.Position = UDim2.new(0.577484, 0, 0.0745721, 0)
+Frame23.Size = UDim2.new(0.339124, 0, 0.566015, 0)
+Frame23.BackgroundColor3 = Color3.new(0.94902, 1, 0)
+Frame23.BorderSizePixel = 100
+Frame23.BorderColor3 = Color3.new(0, 0, 0)
+Frame23.Parent = Mango_hub
+
+local TextButton = Instance.new("TextButton")
+TextButton.Name = "TextButton"
+TextButton.Position = UDim2.new(0.201549, 0, 0.328184, 0)
+TextButton.Size = UDim2.new(0.729508, 0, 0.0863931, 0)
+TextButton.BackgroundColor3 = Color3.new(1, 0.65098, 0.0431373)
+TextButton.BorderSizePixel = 0
+TextButton.BorderColor3 = Color3.new(0, 0, 0)
+TextButton.Text = "Fly"
+TextButton.TextColor3 = Color3.new(0, 0, 0)
+TextButton.TextSize = 14
+TextButton.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextButton.TextScaled = true
+TextButton.TextWrapped = true
+TextButton.Parent = Frame23
+
+local UICorner = Instance.new("UICorner")
+UICorner.Name = "UICorner"
+
+UICorner.Parent = TextButton
+
+local UITextSizeConstraint = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint.Parent = TextButton
+
+local TextButton2 = Instance.new("TextButton")
+TextButton2.Name = "TextButton"
+TextButton2.Position = UDim2.new(0.201549, 0, 0.454917, 0)
+TextButton2.Size = UDim2.new(0.729508, 0, 0.0863931, 0)
+TextButton2.BackgroundColor3 = Color3.new(1, 0.588235, 0.0117647)
+TextButton2.BorderSizePixel = 0
+TextButton2.BorderColor3 = Color3.new(0, 0, 0)
+TextButton2.Text = "Noclip"
+TextButton2.TextColor3 = Color3.new(0, 0, 0)
+TextButton2.TextSize = 14
+TextButton2.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextButton2.TextScaled = true
+TextButton2.TextWrapped = true
+TextButton2.Parent = Frame23
+
+local UICorner2 = Instance.new("UICorner")
+UICorner2.Name = "UICorner"
+
+UICorner2.Parent = TextButton2
+
+local UITextSizeConstraint2 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint2.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint2.Parent = TextButton2
+
+local TextButton3 = Instance.new("TextButton")
+TextButton3.Name = "TextButton"
+TextButton3.Position = UDim2.new(0.201549, 0, 0.591913, 0)
+TextButton3.Size = UDim2.new(0.729508, 0, 0.0863931, 0)
+TextButton3.BackgroundColor3 = Color3.new(1, 0.537255, 0.0117647)
+TextButton3.BorderSizePixel = 0
+TextButton3.BorderColor3 = Color3.new(0, 0, 0)
+TextButton3.Text = "High jump"
+TextButton3.TextColor3 = Color3.new(0, 0, 0)
+TextButton3.TextSize = 14
+TextButton3.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextButton3.TextScaled = true
+TextButton3.TextWrapped = true
+TextButton3.Parent = Frame23
+
+local Gravity_Script = Instance.new("Script")
+Gravity_Script.Name = "Gravity Script"
+
+Gravity_Script.Parent = TextButton3
+
+local UICorner3 = Instance.new("UICorner")
+UICorner3.Name = "UICorner"
+
+UICorner3.Parent = TextButton3
+
+local UITextSizeConstraint3 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint3.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint3.Parent = TextButton3
+
+local TextLabel = Instance.new("TextLabel")
+TextLabel.Name = "TextLabel"
+TextLabel.Position = UDim2.new(0.259677, 0, 0, 0)
+TextLabel.Size = UDim2.new(0.368852, 0, 0.185745, 0)
+TextLabel.BackgroundColor3 = Color3.new(0.0117647, 0.835294, 1)
+TextLabel.BackgroundTransparency = 0.9399999976158142
+TextLabel.BorderSizePixel = 0
+TextLabel.BorderColor3 = Color3.new(0, 0, 0)
+TextLabel.ZIndex = 2
+TextLabel.Transparency = 0.9399999976158142
+TextLabel.Text = "Mango"
+TextLabel.TextColor3 = Color3.new(0, 0, 0)
+TextLabel.TextSize = 14
+TextLabel.FontFace = Font.new("rbxasset://fonts/families/Zekton.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextLabel.TextScaled = true
+TextLabel.TextWrapped = true
+TextLabel.Parent = Frame23
+
+local UITextSizeConstraint4 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint4.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint4.Parent = TextLabel
+
+local UICorner4 = Instance.new("UICorner")
+UICorner4.Name = "UICorner"
+UICorner4.CornerRadius = UDim.new(0, 20)
+UICorner4.Parent = Frame23
+
+local UIStroke = Instance.new("UIStroke")
+UIStroke.Name = "UIStroke"
+UIStroke.Color = Color3.new(1, 0.466667, 0)
+UIStroke.Thickness = 14
+UIStroke.Parent = Frame23
+
+local TextLabel2 = Instance.new("TextLabel")
+TextLabel2.Name = "TextLabel"
+TextLabel2.Position = UDim2.new(0.539518, 0, 0.0228811, 0)
+TextLabel2.Size = UDim2.new(0.389344, 0, 0.149028, 0)
+TextLabel2.BackgroundColor3 = Color3.new(0.0117647, 0.835294, 1)
+TextLabel2.BackgroundTransparency = 0.9399999976158142
+TextLabel2.BorderSizePixel = 0
+TextLabel2.BorderColor3 = Color3.new(0, 0, 0)
+TextLabel2.ZIndex = 2
+TextLabel2.Transparency = 0.9399999976158142
+TextLabel2.Text = "Hub"
+TextLabel2.TextColor3 = Color3.new(0.619608, 0.258824, 0)
+TextLabel2.TextSize = 14
+TextLabel2.FontFace = Font.new("rbxasset://fonts/families/Zekton.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextLabel2.TextScaled = true
+TextLabel2.TextWrapped = true
+TextLabel2.Parent = Frame23
+
+local UITextSizeConstraint5 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint5.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint5.Parent = TextLabel2
+
+local TextLabel3 = Instance.new("TextLabel")
+TextLabel3.Name = "TextLabel"
+TextLabel3.Position = UDim2.new(0.343548, 0, 0.199536, 0)
+TextLabel3.Size = UDim2.new(0.395492, 0, 0.0820734, 0)
+TextLabel3.BackgroundColor3 = Color3.new(1, 1, 1)
+TextLabel3.BackgroundTransparency = 1
+TextLabel3.BorderSizePixel = 0
+TextLabel3.BorderColor3 = Color3.new(0, 0, 0)
+TextLabel3.Transparency = 1
+TextLabel3.Text = "V.1.0.2"
+TextLabel3.TextColor3 = Color3.new(0, 0, 0)
+TextLabel3.TextSize = 14
+TextLabel3.FontFace = Font.new("rbxasset://fonts/families/SpecialElite.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextLabel3.TextScaled = true
+TextLabel3.TextWrapped = true
+TextLabel3.Parent = Frame23
+
+local UITextSizeConstraint6 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint6.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint6.Parent = TextLabel3
+
+local TextLabel4 = Instance.new("TextLabel")
+TextLabel4.Name = "TextLabel"
+TextLabel4.Position = UDim2.new(0.016129, 0, 0.00928074, 0)
+TextLabel4.Size = UDim2.new(0.284836, 0, 0.0561555, 0)
+TextLabel4.BackgroundColor3 = Color3.new(1, 1, 1)
+TextLabel4.BackgroundTransparency = 1
+TextLabel4.BorderSizePixel = 0
+TextLabel4.BorderColor3 = Color3.new(0, 0, 0)
+TextLabel4.Transparency = 1
+TextLabel4.Text = "By timurgam7"
+TextLabel4.TextColor3 = Color3.new(0, 0, 0)
+TextLabel4.TextSize = 14
+TextLabel4.FontFace = Font.new("rbxasset://fonts/families/SpecialElite.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextLabel4.TextScaled = true
+TextLabel4.TextWrapped = true
+TextLabel4.Parent = Frame23
+
+local UITextSizeConstraint7 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint7.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint7.Parent = TextLabel4
+
+local GodMode = Instance.new("TextButton")
+GodMode.Name = "GodMode"
+GodMode.Position = UDim2.new(0.199504, 0, 0.706131, 0)
+GodMode.Size = UDim2.new(0.728016, 0, 0.0973242, 0)
+GodMode.BackgroundColor3 = Color3.new(1, 0.54902, 0)
+GodMode.BorderColor3 = Color3.new(0.105882, 0.164706, 0.207843)
+GodMode.Text = "godmode: off"
+GodMode.TextColor3 = Color3.new(0, 0, 0)
+GodMode.TextSize = 14
+GodMode.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+GodMode.TextScaled = true
+GodMode.TextWrapped = true
+GodMode.Parent = Frame23
+
+local UICorner5 = Instance.new("UICorner")
+UICorner5.Name = "UICorner"
+
+UICorner5.Parent = GodMode
+
+local UITextSizeConstraint8 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint8.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint8.Parent = GodMode
+
+local ImageButton = Instance.new("ImageButton")
+ImageButton.Name = "ImageButton"
+ImageButton.Position = UDim2.new(0.873211, 0, 0.00863931, 0)
+ImageButton.Size = UDim2.new(0.127049, 0, 0.196544, 0)
+ImageButton.BackgroundColor3 = Color3.new(1, 1, 1)
+ImageButton.BorderSizePixel = 0
+ImageButton.BorderColor3 = Color3.new(0, 0, 0)
+ImageButton.Image = "rbxassetid://132008631609491"
+ImageButton.Parent = Frame23
+
+local UIAspectRatioConstraint = Instance.new("UIAspectRatioConstraint")
+UIAspectRatioConstraint.Name = "UIAspectRatioConstraint"
+UIAspectRatioConstraint.AspectRatio = 0.6813187003135681
+UIAspectRatioConstraint.Parent = ImageButton
+
+local TextButton4 = Instance.new("TextButton")
+TextButton4.Name = "TextButton"
+TextButton4.Position = UDim2.new(0.210267, 0, 0.844383, 0)
+TextButton4.Size = UDim2.new(0.715164, 0, 0.0928726, 0)
+TextButton4.BackgroundColor3 = Color3.new(1, 0.65098, 0.0431373)
+TextButton4.BorderSizePixel = 0
+TextButton4.BorderColor3 = Color3.new(0, 0, 0)
+TextButton4.Text = "Invisible"
+TextButton4.TextColor3 = Color3.new(0, 0, 0)
+TextButton4.TextSize = 14
+TextButton4.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextButton4.TextScaled = true
+TextButton4.TextWrapped = true
+TextButton4.Parent = Frame23
+
+local script = Instance.new("Script")
+script.Name = "script"
+
+script.Parent = TextButton4
+
+local UICorner6 = Instance.new("UICorner")
+UICorner6.Name = "UICorner"
+
+UICorner6.Parent = TextButton4
+
+local UITextSizeConstraint9 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint9.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint9.Parent = TextButton4
+
+local TextButton5 = Instance.new("TextButton")
+TextButton5.Name = "TextButton"
+TextButton5.Position = UDim2.new(0.461263, 0, 0.954534, 0)
+TextButton5.Size = UDim2.new(0.157787, 0, 0.0604752, 0)
+TextButton5.BackgroundColor3 = Color3.new(1, 0.65098, 0.0431373)
+TextButton5.BorderSizePixel = 0
+TextButton5.BorderColor3 = Color3.new(0, 0, 0)
+TextButton5.Text = "visible"
+TextButton5.TextColor3 = Color3.new(0, 0, 0)
+TextButton5.TextSize = 14
+TextButton5.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextButton5.TextScaled = true
+TextButton5.TextWrapped = true
+TextButton5.Parent = Frame23
+
+local script2 = Instance.new("Script")
+script2.Name = "script"
+
+script2.Parent = TextButton5
+
+local script3 = Instance.new("Script")
+script3.Name = "script"
+
+script3.Parent = TextButton5
+
+local UICorner7 = Instance.new("UICorner")
+UICorner7.Name = "UICorner"
+
+UICorner7.Parent = TextButton5
+
+local UITextSizeConstraint10 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint10.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint10.Parent = TextButton5
+
+local UIAspectRatioConstraint2 = Instance.new("UIAspectRatioConstraint")
+UIAspectRatioConstraint2.Name = "UIAspectRatioConstraint"
+UIAspectRatioConstraint2.AspectRatio = 1.0539957284927368
+UIAspectRatioConstraint2.Parent = Frame23
+
+local TextButton6 = Instance.new("TextButton")
+TextButton6.Name = "TextButton"
+TextButton6.Position = UDim2.new(0.18763, 0, 0.0831296, 0)
+TextButton6.Size = UDim2.new(0, -102, 0, 81)
+TextButton6.BackgroundColor3 = Color3.new(1, 1, 0.0313726)
+TextButton6.BorderSizePixel = 0
+TextButton6.BorderColor3 = Color3.new(0, 0, 0)
+TextButton6.Text = "."
+TextButton6.TextColor3 = Color3.new(0, 0, 0)
+TextButton6.TextSize = 14
+TextButton6.FontFace = Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextButton6.Parent = Mango_hub
+
+local ImageLabel = Instance.new("ImageLabel")
+ImageLabel.Name = "ImageLabel"
+ImageLabel.Position = UDim2.new(0.116053, 0, 0.0293399, 0)
+ImageLabel.Size = UDim2.new(0, 84, 0, 78)
+ImageLabel.BackgroundColor3 = Color3.new(1, 1, 1)
+ImageLabel.BorderSizePixel = 0
+ImageLabel.BorderColor3 = Color3.new(0, 0, 0)
+ImageLabel.Image = "rbxassetid://117078130894295"
+ImageLabel.ImageColor3 = Color3.new(0.960784, 1, 0.25098)
+ImageLabel.Parent = TextButton6
+
+local UICorner8 = Instance.new("UICorner")
+UICorner8.Name = "UICorner"
+UICorner8.CornerRadius = UDim.new(0, 20)
+UICorner8.Parent = ImageLabel
+
+local ClickDetector = Instance.new("ClickDetector")
+ClickDetector.Name = "ClickDetector"
+
+ClickDetector.Parent = ImageLabel
+
+local UICorner9 = Instance.new("UICorner")
+UICorner9.Name = "UICorner"
+UICorner9.CornerRadius = UDim.new(0, 20)
+UICorner9.Parent = TextButton6
+
+local framesped = Instance.new("Frame")
+framesped.Name = "framesped"
+framesped.Position = UDim2.new(0, 783, 0, 600)
+framesped.Size = UDim2.new(0.216122, 0, 0.172372, 0)
+framesped.BackgroundColor3 = Color3.new(0.952941, 1, 0.027451)
+framesped.BorderSizePixel = 0
+framesped.BorderColor3 = Color3.new(0, 0, 0)
+framesped.Parent = Mango_hub
+
+local Title = Instance.new("TextLabel")
+Title.Name = "Title"
+Title.Size = UDim2.new(1, 0, 0.255319, 0)
+Title.BackgroundColor3 = Color3.new(1, 0.427451, 0.0431373)
+Title.BorderSizePixel = 0
+Title.BorderColor3 = Color3.new(0, 0, 0)
+Title.Text = "Speed ​​by Mangohub"
+Title.TextColor3 = Color3.new(0, 0, 0)
+Title.TextSize = 14
+Title.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+Title.TextScaled = true
+Title.TextWrapped = true
+Title.Parent = framesped
+
+local UICorner10 = Instance.new("UICorner")
+UICorner10.Name = "UICorner"
+
+UICorner10.Parent = Title
+
+local UITextSizeConstraint11 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint11.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint11.Parent = Title
+
+local RunSpeed = Instance.new("TextBox")
+RunSpeed.Name = "RunSpeed"
+RunSpeed.Position = UDim2.new(0.0245715, 0, 0.339944, 0)
+RunSpeed.Size = UDim2.new(0.655949, 0, 0.262411, 0)
+RunSpeed.BackgroundColor3 = Color3.new(0.992157, 0.505882, 0.0784314)
+RunSpeed.BorderSizePixel = 0
+RunSpeed.BorderColor3 = Color3.new(0, 0, 0)
+RunSpeed.Text = ""
+RunSpeed.TextColor3 = Color3.new(0.309804, 0.196078, 0.0117647)
+RunSpeed.TextSize = 14
+RunSpeed.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+RunSpeed.TextScaled = true
+RunSpeed.TextWrapped = true
+RunSpeed.PlaceholderText = "Enter the speed here"
+RunSpeed.PlaceholderColor3 = Color3.new(0, 0, 0)
+RunSpeed.Parent = framesped
+
+local UITextSizeConstraint12 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint12.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint12.Parent = RunSpeed
+
+local ChangeSpeed = Instance.new("TextButton")
+ChangeSpeed.Name = "ChangeSpeed"
+ChangeSpeed.Position = UDim2.new(0.0245699, 0, 0.754717, 0)
+ChangeSpeed.Size = UDim2.new(0.491961, 0, 0.163121, 0)
+ChangeSpeed.BackgroundColor3 = Color3.new(1, 0.54902, 0.0980392)
+ChangeSpeed.BorderSizePixel = 0
+ChangeSpeed.BorderColor3 = Color3.new(0, 0, 0)
+ChangeSpeed.Text = "Change Speed"
+ChangeSpeed.TextColor3 = Color3.new(0, 0, 0)
+ChangeSpeed.TextSize = 14
+ChangeSpeed.FontFace = Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+ChangeSpeed.TextScaled = true
+ChangeSpeed.TextWrapped = true
+ChangeSpeed.Parent = framesped
+
+local Clear = Instance.new("TextButton")
+Clear.Name = "Clear"
+Clear.Position = UDim2.new(0.726608, 0, 0.754717, 0)
+Clear.Size = UDim2.new(0.228296, 0, 0.163121, 0)
+Clear.BackgroundColor3 = Color3.new(1, 0.537255, 0.0745098)
+Clear.BorderSizePixel = 0
+Clear.BorderColor3 = Color3.new(0, 0, 0)
+Clear.Text = "Clear"
+Clear.TextColor3 = Color3.new(0, 0, 0)
+Clear.TextSize = 14
+Clear.FontFace = Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+Clear.TextScaled = true
+Clear.TextWrapped = true
+Clear.Parent = framesped
+
+local NormalSpeed = Instance.new("TextButton")
+NormalSpeed.Name = "NormalSpeed"
+NormalSpeed.Position = UDim2.new(0.784351, 0, 0.402596, 0)
+NormalSpeed.Size = UDim2.new(0.170418, 0, 0.198582, 0)
+NormalSpeed.BackgroundColor3 = Color3.new(1, 0.643137, 0.0666667)
+NormalSpeed.BorderSizePixel = 0
+NormalSpeed.BorderColor3 = Color3.new(0, 0, 0)
+NormalSpeed.Text = "Normal Speed"
+NormalSpeed.TextColor3 = Color3.new(0, 0, 0)
+NormalSpeed.TextSize = 14
+NormalSpeed.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+NormalSpeed.TextScaled = true
+NormalSpeed.TextWrapped = true
+NormalSpeed.Parent = framesped
+
+local UITextSizeConstraint13 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint13.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint13.Parent = NormalSpeed
+
+local UICorner11 = Instance.new("UICorner")
+UICorner11.Name = "UICorner"
+
+UICorner11.Parent = framesped
+
+local UIStroke2 = Instance.new("UIStroke")
+UIStroke2.Name = "UIStroke"
+UIStroke2.Color = Color3.new(1, 0.572549, 0.0470588)
+UIStroke2.Thickness = 5
+UIStroke2.Parent = framesped
+
+local Frame232 = Instance.new("Frame")
+Frame232.Name = "Frame23"
+Frame232.Position = UDim2.new(0.577484, 0, 0.0745721, 0)
+Frame232.Size = UDim2.new(0.339124, 0, 0.566015, 0)
+Frame232.BackgroundColor3 = Color3.new(0.94902, 1, 0)
+Frame232.BorderSizePixel = 100
+Frame232.BorderColor3 = Color3.new(0, 0, 0)
+Frame232.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+
+local TextButton7 = Instance.new("TextButton")
+TextButton7.Name = "TextButton"
+TextButton7.Position = UDim2.new(0.201549, 0, 0.328184, 0)
+TextButton7.Size = UDim2.new(0.729508, 0, 0.0863931, 0)
+TextButton7.BackgroundColor3 = Color3.new(1, 0.65098, 0.0431373)
+TextButton7.BorderSizePixel = 0
+TextButton7.BorderColor3 = Color3.new(0, 0, 0)
+TextButton7.Text = "Fly"
+TextButton7.TextColor3 = Color3.new(0, 0, 0)
+TextButton7.TextSize = 14
+TextButton7.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextButton7.TextScaled = true
+TextButton7.TextWrapped = true
+TextButton7.Parent = Frame232
+
+local UICorner12 = Instance.new("UICorner")
+UICorner12.Name = "UICorner"
+
+UICorner12.Parent = TextButton7
+
+local UITextSizeConstraint14 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint14.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint14.Parent = TextButton7
+
+local TextButton8 = Instance.new("TextButton")
+TextButton8.Name = "TextButton"
+TextButton8.Position = UDim2.new(0.201549, 0, 0.454917, 0)
+TextButton8.Size = UDim2.new(0.729508, 0, 0.0863931, 0)
+TextButton8.BackgroundColor3 = Color3.new(1, 0.588235, 0.0117647)
+TextButton8.BorderSizePixel = 0
+TextButton8.BorderColor3 = Color3.new(0, 0, 0)
+TextButton8.Text = "Noclip"
+TextButton8.TextColor3 = Color3.new(0, 0, 0)
+TextButton8.TextSize = 14
+TextButton8.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextButton8.TextScaled = true
+TextButton8.TextWrapped = true
+TextButton8.Parent = Frame232
+
+local UICorner13 = Instance.new("UICorner")
+UICorner13.Name = "UICorner"
+
+UICorner13.Parent = TextButton8
+
+local UITextSizeConstraint15 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint15.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint15.Parent = TextButton8
+
+local TextButton9 = Instance.new("TextButton")
+TextButton9.Name = "TextButton"
+TextButton9.Position = UDim2.new(0.201549, 0, 0.591913, 0)
+TextButton9.Size = UDim2.new(0.729508, 0, 0.0863931, 0)
+TextButton9.BackgroundColor3 = Color3.new(1, 0.537255, 0.0117647)
+TextButton9.BorderSizePixel = 0
+TextButton9.BorderColor3 = Color3.new(0, 0, 0)
+TextButton9.Text = "High jump"
+TextButton9.TextColor3 = Color3.new(0, 0, 0)
+TextButton9.TextSize = 14
+TextButton9.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextButton9.TextScaled = true
+TextButton9.TextWrapped = true
+TextButton9.Parent = Frame232
+
+local Gravity_Script2 = Instance.new("Script")
+Gravity_Script2.Name = "Gravity Script"
+
+Gravity_Script2.Parent = TextButton9
+
+local UICorner14 = Instance.new("UICorner")
+UICorner14.Name = "UICorner"
+
+UICorner14.Parent = TextButton9
+
+local UITextSizeConstraint16 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint16.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint16.Parent = TextButton9
+
+local TextLabel5 = Instance.new("TextLabel")
+TextLabel5.Name = "TextLabel"
+TextLabel5.Position = UDim2.new(0.259677, 0, 0, 0)
+TextLabel5.Size = UDim2.new(0.368852, 0, 0.185745, 0)
+TextLabel5.BackgroundColor3 = Color3.new(0.0117647, 0.835294, 1)
+TextLabel5.BackgroundTransparency = 0.9399999976158142
+TextLabel5.BorderSizePixel = 0
+TextLabel5.BorderColor3 = Color3.new(0, 0, 0)
+TextLabel5.ZIndex = 2
+TextLabel5.Transparency = 0.9399999976158142
+TextLabel5.Text = "Mango"
+TextLabel5.TextColor3 = Color3.new(0, 0, 0)
+TextLabel5.TextSize = 14
+TextLabel5.FontFace = Font.new("rbxasset://fonts/families/Zekton.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextLabel5.TextScaled = true
+TextLabel5.TextWrapped = true
+TextLabel5.Parent = Frame232
+
+local UITextSizeConstraint17 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint17.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint17.Parent = TextLabel5
+
+local UICorner15 = Instance.new("UICorner")
+UICorner15.Name = "UICorner"
+UICorner15.CornerRadius = UDim.new(0, 20)
+UICorner15.Parent = Frame232
+
+local UIStroke3 = Instance.new("UIStroke")
+UIStroke3.Name = "UIStroke"
+UIStroke3.Color = Color3.new(1, 0.466667, 0)
+UIStroke3.Thickness = 14
+UIStroke3.Parent = Frame232
+
+local TextLabel6 = Instance.new("TextLabel")
+TextLabel6.Name = "TextLabel"
+TextLabel6.Position = UDim2.new(0.539518, 0, 0.0228811, 0)
+TextLabel6.Size = UDim2.new(0.389344, 0, 0.149028, 0)
+TextLabel6.BackgroundColor3 = Color3.new(0.0117647, 0.835294, 1)
+TextLabel6.BackgroundTransparency = 0.9399999976158142
+TextLabel6.BorderSizePixel = 0
+TextLabel6.BorderColor3 = Color3.new(0, 0, 0)
+TextLabel6.ZIndex = 2
+TextLabel6.Transparency = 0.9399999976158142
+TextLabel6.Text = "Hub"
+TextLabel6.TextColor3 = Color3.new(0.619608, 0.258824, 0)
+TextLabel6.TextSize = 14
+TextLabel6.FontFace = Font.new("rbxasset://fonts/families/Zekton.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextLabel6.TextScaled = true
+TextLabel6.TextWrapped = true
+TextLabel6.Parent = Frame232
+
+local UITextSizeConstraint18 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint18.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint18.Parent = TextLabel6
+
+local TextLabel7 = Instance.new("TextLabel")
+TextLabel7.Name = "TextLabel"
+TextLabel7.Position = UDim2.new(0.343548, 0, 0.199536, 0)
+TextLabel7.Size = UDim2.new(0.395492, 0, 0.0820734, 0)
+TextLabel7.BackgroundColor3 = Color3.new(1, 1, 1)
+TextLabel7.BackgroundTransparency = 1
+TextLabel7.BorderSizePixel = 0
+TextLabel7.BorderColor3 = Color3.new(0, 0, 0)
+TextLabel7.Transparency = 1
+TextLabel7.Text = "V.1.0.2"
+TextLabel7.TextColor3 = Color3.new(0, 0, 0)
+TextLabel7.TextSize = 14
+TextLabel7.FontFace = Font.new("rbxasset://fonts/families/SpecialElite.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextLabel7.TextScaled = true
+TextLabel7.TextWrapped = true
+TextLabel7.Parent = Frame232
+
+local UITextSizeConstraint19 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint19.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint19.Parent = TextLabel7
+
+local TextLabel8 = Instance.new("TextLabel")
+TextLabel8.Name = "TextLabel"
+TextLabel8.Position = UDim2.new(0.016129, 0, 0.00928074, 0)
+TextLabel8.Size = UDim2.new(0.284836, 0, 0.0561555, 0)
+TextLabel8.BackgroundColor3 = Color3.new(1, 1, 1)
+TextLabel8.BackgroundTransparency = 1
+TextLabel8.BorderSizePixel = 0
+TextLabel8.BorderColor3 = Color3.new(0, 0, 0)
+TextLabel8.Transparency = 1
+TextLabel8.Text = "By timurgam7"
+TextLabel8.TextColor3 = Color3.new(0, 0, 0)
+TextLabel8.TextSize = 14
+TextLabel8.FontFace = Font.new("rbxasset://fonts/families/SpecialElite.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextLabel8.TextScaled = true
+TextLabel8.TextWrapped = true
+TextLabel8.Parent = Frame232
+
+local UITextSizeConstraint20 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint20.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint20.Parent = TextLabel8
+
+local GodMode2 = Instance.new("TextButton")
+GodMode2.Name = "GodMode"
+GodMode2.Position = UDim2.new(0.199504, 0, 0.706131, 0)
+GodMode2.Size = UDim2.new(0.728016, 0, 0.0973242, 0)
+GodMode2.BackgroundColor3 = Color3.new(1, 0.54902, 0)
+GodMode2.BorderColor3 = Color3.new(0.105882, 0.164706, 0.207843)
+GodMode2.Text = "godmode: off"
+GodMode2.TextColor3 = Color3.new(0, 0, 0)
+GodMode2.TextSize = 14
+GodMode2.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+GodMode2.TextScaled = true
+GodMode2.TextWrapped = true
+GodMode2.Parent = Frame232
+
+local UICorner16 = Instance.new("UICorner")
+UICorner16.Name = "UICorner"
+
+UICorner16.Parent = GodMode2
+
+local UITextSizeConstraint21 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint21.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint21.Parent = GodMode2
+
+local ImageButton2 = Instance.new("ImageButton")
+ImageButton2.Name = "ImageButton"
+ImageButton2.Position = UDim2.new(0.873211, 0, 0.00863931, 0)
+ImageButton2.Size = UDim2.new(0.127049, 0, 0.196544, 0)
+ImageButton2.BackgroundColor3 = Color3.new(1, 1, 1)
+ImageButton2.BorderSizePixel = 0
+ImageButton2.BorderColor3 = Color3.new(0, 0, 0)
+ImageButton2.Image = "rbxassetid://132008631609491"
+ImageButton2.Parent = Frame232
+
+local UIAspectRatioConstraint3 = Instance.new("UIAspectRatioConstraint")
+UIAspectRatioConstraint3.Name = "UIAspectRatioConstraint"
+UIAspectRatioConstraint3.AspectRatio = 0.6813187003135681
+UIAspectRatioConstraint3.Parent = ImageButton2
+
+local TextButton10 = Instance.new("TextButton")
+TextButton10.Name = "TextButton"
+TextButton10.Position = UDim2.new(0.210267, 0, 0.844383, 0)
+TextButton10.Size = UDim2.new(0.715164, 0, 0.0928726, 0)
+TextButton10.BackgroundColor3 = Color3.new(1, 0.65098, 0.0431373)
+TextButton10.BorderSizePixel = 0
+TextButton10.BorderColor3 = Color3.new(0, 0, 0)
+TextButton10.Text = "Invisible"
+TextButton10.TextColor3 = Color3.new(0, 0, 0)
+TextButton10.TextSize = 14
+TextButton10.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextButton10.TextScaled = true
+TextButton10.TextWrapped = true
+TextButton10.Parent = Frame232
+
+local script4 = Instance.new("Script")
+script4.Name = "script"
+
+script4.Parent = TextButton10
+
+local UICorner17 = Instance.new("UICorner")
+UICorner17.Name = "UICorner"
+
+UICorner17.Parent = TextButton10
+
+local UITextSizeConstraint22 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint22.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint22.Parent = TextButton10
+
+local TextButton11 = Instance.new("TextButton")
+TextButton11.Name = "TextButton"
+TextButton11.Position = UDim2.new(0.461263, 0, 0.954534, 0)
+TextButton11.Size = UDim2.new(0.157787, 0, 0.0604752, 0)
+TextButton11.BackgroundColor3 = Color3.new(1, 0.65098, 0.0431373)
+TextButton11.BorderSizePixel = 0
+TextButton11.BorderColor3 = Color3.new(0, 0, 0)
+TextButton11.Text = "visible"
+TextButton11.TextColor3 = Color3.new(0, 0, 0)
+TextButton11.TextSize = 14
+TextButton11.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextButton11.TextScaled = true
+TextButton11.TextWrapped = true
+TextButton11.Parent = Frame232
+
+local script5 = Instance.new("Script")
+script5.Name = "script"
+
+script5.Parent = TextButton11
+
+local script6 = Instance.new("Script")
+script6.Name = "script"
+
+script6.Parent = TextButton11
+
+local UICorner18 = Instance.new("UICorner")
+UICorner18.Name = "UICorner"
+
+UICorner18.Parent = TextButton11
+
+local UITextSizeConstraint23 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint23.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint23.Parent = TextButton11
+
+local UIAspectRatioConstraint4 = Instance.new("UIAspectRatioConstraint")
+UIAspectRatioConstraint4.Name = "UIAspectRatioConstraint"
+UIAspectRatioConstraint4.AspectRatio = 1.0539957284927368
+UIAspectRatioConstraint4.Parent = Frame232
+
+local UIAspectRatioConstraint5 = Instance.new("UIAspectRatioConstraint")
+UIAspectRatioConstraint5.Name = "UIAspectRatioConstraint"
+UIAspectRatioConstraint5.AspectRatio = 1.0539957284927368
+UIAspectRatioConstraint5.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+
+local UICorner19 = Instance.new("UICorner")
+UICorner19.Name = "UICorner"
+UICorner19.CornerRadius = UDim.new(0, 20)
+UICorner19.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+
+local UIStroke4 = Instance.new("UIStroke")
+UIStroke4.Name = "UIStroke"
+UIStroke4.Color = Color3.new(1, 0.466667, 0)
+UIStroke4.Thickness = 14
+UIStroke4.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+
+local ImageButton3 = Instance.new("ImageButton")
+ImageButton3.Name = "ImageButton"
+ImageButton3.Position = UDim2.new(0.873211, 0, 0.00863931, 0)
+ImageButton3.Size = UDim2.new(0.127049, 0, 0.196544, 0)
+ImageButton3.BackgroundColor3 = Color3.new(1, 1, 1)
+ImageButton3.BorderSizePixel = 0
+ImageButton3.BorderColor3 = Color3.new(0, 0, 0)
+ImageButton3.Image = "rbxassetid://132008631609491"
+ImageButton3.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+
+local UIAspectRatioConstraint6 = Instance.new("UIAspectRatioConstraint")
+UIAspectRatioConstraint6.Name = "UIAspectRatioConstraint"
+UIAspectRatioConstraint6.AspectRatio = 0.6813187003135681
+UIAspectRatioConstraint6.Parent = ImageButton3
+
+local GodMode3 = Instance.new("TextButton")
+GodMode3.Name = "GodMode"
+GodMode3.Position = UDim2.new(0.199504, 0, 0.706131, 0)
+GodMode3.Size = UDim2.new(0.728016, 0, 0.0973242, 0)
+GodMode3.BackgroundColor3 = Color3.new(1, 0.54902, 0)
+GodMode3.BorderColor3 = Color3.new(0.105882, 0.164706, 0.207843)
+GodMode3.Text = "godmode: off"
+GodMode3.TextColor3 = Color3.new(0, 0, 0)
+GodMode3.TextSize = 14
+GodMode3.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+GodMode3.TextScaled = true
+GodMode3.TextWrapped = true
+GodMode3.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+
+local UICorner20 = Instance.new("UICorner")
+UICorner20.Name = "UICorner"
+
+UICorner20.Parent = GodMode3
+
+local UITextSizeConstraint24 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint24.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint24.Parent = GodMode3
+
+local TextButton12 = Instance.new("TextButton")
+TextButton12.Name = "TextButton"
+TextButton12.Position = UDim2.new(0.201549, 0, 0.328184, 0)
+TextButton12.Size = UDim2.new(0.729508, 0, 0.0863931, 0)
+TextButton12.BackgroundColor3 = Color3.new(1, 0.65098, 0.0431373)
+TextButton12.BorderSizePixel = 0
+TextButton12.BorderColor3 = Color3.new(0, 0, 0)
+TextButton12.Text = "Fly"
+TextButton12.TextColor3 = Color3.new(0, 0, 0)
+TextButton12.TextSize = 14
+TextButton12.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextButton12.TextScaled = true
+TextButton12.TextWrapped = true
+TextButton12.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+
+local UICorner21 = Instance.new("UICorner")
+UICorner21.Name = "UICorner"
+
+UICorner21.Parent = TextButton12
+
+local UITextSizeConstraint25 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint25.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint25.Parent = TextButton12
+
+local TextButton13 = Instance.new("TextButton")
+TextButton13.Name = "TextButton"
+TextButton13.Position = UDim2.new(0.201549, 0, 0.454917, 0)
+TextButton13.Size = UDim2.new(0.729508, 0, 0.0863931, 0)
+TextButton13.BackgroundColor3 = Color3.new(1, 0.588235, 0.0117647)
+TextButton13.BorderSizePixel = 0
+TextButton13.BorderColor3 = Color3.new(0, 0, 0)
+TextButton13.Text = "Noclip"
+TextButton13.TextColor3 = Color3.new(0, 0, 0)
+TextButton13.TextSize = 14
+TextButton13.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextButton13.TextScaled = true
+TextButton13.TextWrapped = true
+TextButton13.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+
+local UICorner22 = Instance.new("UICorner")
+UICorner22.Name = "UICorner"
+
+UICorner22.Parent = TextButton13
+
+local UITextSizeConstraint26 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint26.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint26.Parent = TextButton13
+
+local TextButton14 = Instance.new("TextButton")
+TextButton14.Name = "TextButton"
+TextButton14.Position = UDim2.new(0.201549, 0, 0.591913, 0)
+TextButton14.Size = UDim2.new(0.729508, 0, 0.0863931, 0)
+TextButton14.BackgroundColor3 = Color3.new(1, 0.537255, 0.0117647)
+TextButton14.BorderSizePixel = 0
+TextButton14.BorderColor3 = Color3.new(0, 0, 0)
+TextButton14.Text = "High jump"
+TextButton14.TextColor3 = Color3.new(0, 0, 0)
+TextButton14.TextSize = 14
+TextButton14.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextButton14.TextScaled = true
+TextButton14.TextWrapped = true
+TextButton14.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+
+local Gravity_Script3 = Instance.new("Script")
+Gravity_Script3.Name = "Gravity Script"
+
+Gravity_Script3.Parent = TextButton14
+
+local UICorner23 = Instance.new("UICorner")
+UICorner23.Name = "UICorner"
+
+UICorner23.Parent = TextButton14
+
+local UITextSizeConstraint27 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint27.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint27.Parent = TextButton14
+
+local TextButton15 = Instance.new("TextButton")
+TextButton15.Name = "TextButton"
+TextButton15.Position = UDim2.new(0.210267, 0, 0.844383, 0)
+TextButton15.Size = UDim2.new(0.715164, 0, 0.0928726, 0)
+TextButton15.BackgroundColor3 = Color3.new(1, 0.65098, 0.0431373)
+TextButton15.BorderSizePixel = 0
+TextButton15.BorderColor3 = Color3.new(0, 0, 0)
+TextButton15.Text = "Invisible"
+TextButton15.TextColor3 = Color3.new(0, 0, 0)
+TextButton15.TextSize = 14
+TextButton15.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextButton15.TextScaled = true
+TextButton15.TextWrapped = true
+TextButton15.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+
+local script7 = Instance.new("Script")
+script7.Name = "script"
+
+script7.Parent = TextButton15
+
+local UICorner24 = Instance.new("UICorner")
+UICorner24.Name = "UICorner"
+
+UICorner24.Parent = TextButton15
+
+local UITextSizeConstraint28 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint28.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint28.Parent = TextButton15
+
+local TextButton16 = Instance.new("TextButton")
+TextButton16.Name = "TextButton"
+TextButton16.Position = UDim2.new(0.461263, 0, 0.954534, 0)
+TextButton16.Size = UDim2.new(0.157787, 0, 0.0604752, 0)
+TextButton16.BackgroundColor3 = Color3.new(1, 0.65098, 0.0431373)
+TextButton16.BorderSizePixel = 0
+TextButton16.BorderColor3 = Color3.new(0, 0, 0)
+TextButton16.Text = "visible"
+TextButton16.TextColor3 = Color3.new(0, 0, 0)
+TextButton16.TextSize = 14
+TextButton16.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextButton16.TextScaled = true
+TextButton16.TextWrapped = true
+TextButton16.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+
+local script8 = Instance.new("Script")
+script8.Name = "script"
+
+script8.Parent = TextButton16
+
+local script9 = Instance.new("Script")
+script9.Name = "script"
+
+script9.Parent = TextButton16
+
+local UICorner25 = Instance.new("UICorner")
+UICorner25.Name = "UICorner"
+
+UICorner25.Parent = TextButton16
+
+local UITextSizeConstraint29 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint29.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint29.Parent = TextButton16
+
+local TextLabel9 = Instance.new("TextLabel")
+TextLabel9.Name = "TextLabel"
+TextLabel9.Position = UDim2.new(0.259677, 0, 0, 0)
+TextLabel9.Size = UDim2.new(0.368852, 0, 0.185745, 0)
+TextLabel9.BackgroundColor3 = Color3.new(0.0117647, 0.835294, 1)
+TextLabel9.BackgroundTransparency = 0.9399999976158142
+TextLabel9.BorderSizePixel = 0
+TextLabel9.BorderColor3 = Color3.new(0, 0, 0)
+TextLabel9.ZIndex = 2
+TextLabel9.Transparency = 0.9399999976158142
+TextLabel9.Text = "Mango"
+TextLabel9.TextColor3 = Color3.new(0, 0, 0)
+TextLabel9.TextSize = 14
+TextLabel9.FontFace = Font.new("rbxasset://fonts/families/Zekton.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextLabel9.TextScaled = true
+TextLabel9.TextWrapped = true
+TextLabel9.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+
+local UITextSizeConstraint30 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint30.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint30.Parent = TextLabel9
+
+local TextLabel10 = Instance.new("TextLabel")
+TextLabel10.Name = "TextLabel"
+TextLabel10.Position = UDim2.new(0.539518, 0, 0.0228811, 0)
+TextLabel10.Size = UDim2.new(0.389344, 0, 0.149028, 0)
+TextLabel10.BackgroundColor3 = Color3.new(0.0117647, 0.835294, 1)
+TextLabel10.BackgroundTransparency = 0.9399999976158142
+TextLabel10.BorderSizePixel = 0
+TextLabel10.BorderColor3 = Color3.new(0, 0, 0)
+TextLabel10.ZIndex = 2
+TextLabel10.Transparency = 0.9399999976158142
+TextLabel10.Text = "Hub"
+TextLabel10.TextColor3 = Color3.new(0.619608, 0.258824, 0)
+TextLabel10.TextSize = 14
+TextLabel10.FontFace = Font.new("rbxasset://fonts/families/Zekton.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextLabel10.TextScaled = true
+TextLabel10.TextWrapped = true
+TextLabel10.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+
+local UITextSizeConstraint31 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint31.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint31.Parent = TextLabel10
+
+local TextLabel11 = Instance.new("TextLabel")
+TextLabel11.Name = "TextLabel"
+TextLabel11.Position = UDim2.new(0.343548, 0, 0.199536, 0)
+TextLabel11.Size = UDim2.new(0.395492, 0, 0.0820734, 0)
+TextLabel11.BackgroundColor3 = Color3.new(1, 1, 1)
+TextLabel11.BackgroundTransparency = 1
+TextLabel11.BorderSizePixel = 0
+TextLabel11.BorderColor3 = Color3.new(0, 0, 0)
+TextLabel11.Transparency = 1
+TextLabel11.Text = "V.1.0.2"
+TextLabel11.TextColor3 = Color3.new(0, 0, 0)
+TextLabel11.TextSize = 14
+TextLabel11.FontFace = Font.new("rbxasset://fonts/families/SpecialElite.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextLabel11.TextScaled = true
+TextLabel11.TextWrapped = true
+TextLabel11.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+
+local UITextSizeConstraint32 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint32.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint32.Parent = TextLabel11
+
+local TextLabel12 = Instance.new("TextLabel")
+TextLabel12.Name = "TextLabel"
+TextLabel12.Position = UDim2.new(0.016129, 0, 0.00928074, 0)
+TextLabel12.Size = UDim2.new(0.284836, 0, 0.0561555, 0)
+TextLabel12.BackgroundColor3 = Color3.new(1, 1, 1)
+TextLabel12.BackgroundTransparency = 1
+TextLabel12.BorderSizePixel = 0
+TextLabel12.BorderColor3 = Color3.new(0, 0, 0)
+TextLabel12.Transparency = 1
+TextLabel12.Text = "By timurgam7"
+TextLabel12.TextColor3 = Color3.new(0, 0, 0)
+TextLabel12.TextSize = 14
+TextLabel12.FontFace = Font.new("rbxasset://fonts/families/SpecialElite.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextLabel12.TextScaled = true
+TextLabel12.TextWrapped = true
+TextLabel12.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+
+local UITextSizeConstraint33 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint33.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint33.Parent = TextLabel12
+
+local framesped2 = Instance.new("Frame")
+framesped2.Name = "framesped"
+framesped2.Position = UDim2.new(0, 783, 0, 600)
+framesped2.Size = UDim2.new(0.216122, 0, 0.172372, 0)
+framesped2.BackgroundColor3 = Color3.new(0.952941, 1, 0.027451)
+framesped2.BorderSizePixel = 0
+framesped2.BorderColor3 = Color3.new(0, 0, 0)
+framesped2.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+
+local Title2 = Instance.new("TextLabel")
+Title2.Name = "Title"
+Title2.Size = UDim2.new(1, 0, 0.255319, 0)
+Title2.BackgroundColor3 = Color3.new(1, 0.427451, 0.0431373)
+Title2.BorderSizePixel = 0
+Title2.BorderColor3 = Color3.new(0, 0, 0)
+Title2.Text = "Speed ​​by Mangohub"
+Title2.TextColor3 = Color3.new(0, 0, 0)
+Title2.TextSize = 14
+Title2.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+Title2.TextScaled = true
+Title2.TextWrapped = true
+Title2.Parent = framesped2
+
+local UICorner26 = Instance.new("UICorner")
+UICorner26.Name = "UICorner"
+
+UICorner26.Parent = Title2
+
+local UITextSizeConstraint34 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint34.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint34.Parent = Title2
+
+local RunSpeed2 = Instance.new("TextBox")
+RunSpeed2.Name = "RunSpeed"
+RunSpeed2.Position = UDim2.new(0.0245715, 0, 0.339944, 0)
+RunSpeed2.Size = UDim2.new(0.655949, 0, 0.262411, 0)
+RunSpeed2.BackgroundColor3 = Color3.new(0.992157, 0.505882, 0.0784314)
+RunSpeed2.BorderSizePixel = 0
+RunSpeed2.BorderColor3 = Color3.new(0, 0, 0)
+RunSpeed2.Text = ""
+RunSpeed2.TextColor3 = Color3.new(0.309804, 0.196078, 0.0117647)
+RunSpeed2.TextSize = 14
+RunSpeed2.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+RunSpeed2.TextScaled = true
+RunSpeed2.TextWrapped = true
+RunSpeed2.PlaceholderText = "Enter the speed here"
+RunSpeed2.PlaceholderColor3 = Color3.new(0, 0, 0)
+RunSpeed2.Parent = framesped2
+
+local UITextSizeConstraint35 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint35.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint35.Parent = RunSpeed2
+
+local ChangeSpeed2 = Instance.new("TextButton")
+ChangeSpeed2.Name = "ChangeSpeed"
+ChangeSpeed2.Position = UDim2.new(0.0245699, 0, 0.754717, 0)
+ChangeSpeed2.Size = UDim2.new(0.491961, 0, 0.163121, 0)
+ChangeSpeed2.BackgroundColor3 = Color3.new(1, 0.54902, 0.0980392)
+ChangeSpeed2.BorderSizePixel = 0
+ChangeSpeed2.BorderColor3 = Color3.new(0, 0, 0)
+ChangeSpeed2.Text = "Change Speed"
+ChangeSpeed2.TextColor3 = Color3.new(0, 0, 0)
+ChangeSpeed2.TextSize = 14
+ChangeSpeed2.FontFace = Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+ChangeSpeed2.TextScaled = true
+ChangeSpeed2.TextWrapped = true
+ChangeSpeed2.Parent = framesped2
+
+local Clear2 = Instance.new("TextButton")
+Clear2.Name = "Clear"
+Clear2.Position = UDim2.new(0.726608, 0, 0.754717, 0)
+Clear2.Size = UDim2.new(0.228296, 0, 0.163121, 0)
+Clear2.BackgroundColor3 = Color3.new(1, 0.537255, 0.0745098)
+Clear2.BorderSizePixel = 0
+Clear2.BorderColor3 = Color3.new(0, 0, 0)
+Clear2.Text = "Clear"
+Clear2.TextColor3 = Color3.new(0, 0, 0)
+Clear2.TextSize = 14
+Clear2.FontFace = Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+Clear2.TextScaled = true
+Clear2.TextWrapped = true
+Clear2.Parent = framesped2
+
+local NormalSpeed2 = Instance.new("TextButton")
+NormalSpeed2.Name = "NormalSpeed"
+NormalSpeed2.Position = UDim2.new(0.784351, 0, 0.402596, 0)
+NormalSpeed2.Size = UDim2.new(0.170418, 0, 0.198582, 0)
+NormalSpeed2.BackgroundColor3 = Color3.new(1, 0.643137, 0.0666667)
+NormalSpeed2.BorderSizePixel = 0
+NormalSpeed2.BorderColor3 = Color3.new(0, 0, 0)
+NormalSpeed2.Text = "Normal Speed"
+NormalSpeed2.TextColor3 = Color3.new(0, 0, 0)
+NormalSpeed2.TextSize = 14
+NormalSpeed2.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+NormalSpeed2.TextScaled = true
+NormalSpeed2.TextWrapped = true
+NormalSpeed2.Parent = framesped2
+
+local UITextSizeConstraint36 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint36.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint36.Parent = NormalSpeed2
+
+local UICorner27 = Instance.new("UICorner")
+UICorner27.Name = "UICorner"
+
+UICorner27.Parent = framesped2
+
+local UIStroke5 = Instance.new("UIStroke")
+UIStroke5.Name = "UIStroke"
+UIStroke5.Color = Color3.new(1, 0.572549, 0.0470588)
+UIStroke5.Thickness = 5
+UIStroke5.Parent = framesped2
+
+local UICorner28 = Instance.new("UICorner")
+UICorner28.Name = "UICorner"
+
+UICorner28.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+
+local UIStroke6 = Instance.new("UIStroke")
+UIStroke6.Name = "UIStroke"
+UIStroke6.Color = Color3.new(1, 0.572549, 0.0470588)
+UIStroke6.Thickness = 5
+UIStroke6.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+
+local ChangeSpeed3 = Instance.new("TextButton")
+ChangeSpeed3.Name = "ChangeSpeed"
+ChangeSpeed3.Position = UDim2.new(0.0245699, 0, 0.754717, 0)
+ChangeSpeed3.Size = UDim2.new(0.491961, 0, 0.163121, 0)
+ChangeSpeed3.BackgroundColor3 = Color3.new(1, 0.54902, 0.0980392)
+ChangeSpeed3.BorderSizePixel = 0
+ChangeSpeed3.BorderColor3 = Color3.new(0, 0, 0)
+ChangeSpeed3.Text = "Change Speed"
+ChangeSpeed3.TextColor3 = Color3.new(0, 0, 0)
+ChangeSpeed3.TextSize = 14
+ChangeSpeed3.FontFace = Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+ChangeSpeed3.TextScaled = true
+ChangeSpeed3.TextWrapped = true
+ChangeSpeed3.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+
+local Clear3 = Instance.new("TextButton")
+Clear3.Name = "Clear"
+Clear3.Position = UDim2.new(0.726608, 0, 0.754717, 0)
+Clear3.Size = UDim2.new(0.228296, 0, 0.163121, 0)
+Clear3.BackgroundColor3 = Color3.new(1, 0.537255, 0.0745098)
+Clear3.BorderSizePixel = 0
+Clear3.BorderColor3 = Color3.new(0, 0, 0)
+Clear3.Text = "Clear"
+Clear3.TextColor3 = Color3.new(0, 0, 0)
+Clear3.TextSize = 14
+Clear3.FontFace = Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+Clear3.TextScaled = true
+Clear3.TextWrapped = true
+Clear3.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+
+local NormalSpeed3 = Instance.new("TextButton")
+NormalSpeed3.Name = "NormalSpeed"
+NormalSpeed3.Position = UDim2.new(0.784351, 0, 0.402596, 0)
+NormalSpeed3.Size = UDim2.new(0.170418, 0, 0.198582, 0)
+NormalSpeed3.BackgroundColor3 = Color3.new(1, 0.643137, 0.0666667)
+NormalSpeed3.BorderSizePixel = 0
+NormalSpeed3.BorderColor3 = Color3.new(0, 0, 0)
+NormalSpeed3.Text = "Normal Speed"
+NormalSpeed3.TextColor3 = Color3.new(0, 0, 0)
+NormalSpeed3.TextSize = 14
+NormalSpeed3.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+NormalSpeed3.TextScaled = true
+NormalSpeed3.TextWrapped = true
+NormalSpeed3.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+
+local UITextSizeConstraint37 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint37.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint37.Parent = NormalSpeed3
+
+local RunSpeed3 = Instance.new("TextBox")
+RunSpeed3.Name = "RunSpeed"
+RunSpeed3.Position = UDim2.new(0.0245715, 0, 0.339944, 0)
+RunSpeed3.Size = UDim2.new(0.655949, 0, 0.262411, 0)
+RunSpeed3.BackgroundColor3 = Color3.new(0.992157, 0.505882, 0.0784314)
+RunSpeed3.BorderSizePixel = 0
+RunSpeed3.BorderColor3 = Color3.new(0, 0, 0)
+RunSpeed3.Text = ""
+RunSpeed3.TextColor3 = Color3.new(0.309804, 0.196078, 0.0117647)
+RunSpeed3.TextSize = 14
+RunSpeed3.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+RunSpeed3.TextScaled = true
+RunSpeed3.TextWrapped = true
+RunSpeed3.PlaceholderText = "Enter the speed here"
+RunSpeed3.PlaceholderColor3 = Color3.new(0, 0, 0)
+RunSpeed3.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+
+local UITextSizeConstraint38 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint38.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint38.Parent = RunSpeed3
+
+local Title3 = Instance.new("TextLabel")
+Title3.Name = "Title"
+Title3.Size = UDim2.new(1, 0, 0.255319, 0)
+Title3.BackgroundColor3 = Color3.new(1, 0.427451, 0.0431373)
+Title3.BorderSizePixel = 0
+Title3.BorderColor3 = Color3.new(0, 0, 0)
+Title3.Text = "Speed ​​by Mangohub"
+Title3.TextColor3 = Color3.new(0, 0, 0)
+Title3.TextSize = 14
+Title3.FontFace = Font.new("rbxasset://fonts/families/Roboto.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+Title3.TextScaled = true
+Title3.TextWrapped = true
+Title3.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+
+local UICorner29 = Instance.new("UICorner")
+UICorner29.Name = "UICorner"
+
+UICorner29.Parent = Title3
+
+local UITextSizeConstraint39 = Instance.new("UITextSizeConstraint")
+UITextSizeConstraint39.Name = "UITextSizeConstraint"
+
+UITextSizeConstraint39.Parent = Title3
+
+local TextButton17 = Instance.new("TextButton")
+TextButton17.Name = "TextButton"
+TextButton17.Position = UDim2.new(0.18763, 0, 0.0831296, 0)
+TextButton17.Size = UDim2.new(0, -102, 0, 81)
+TextButton17.BackgroundColor3 = Color3.new(1, 1, 0.0313726)
+TextButton17.BorderSizePixel = 0
+TextButton17.BorderColor3 = Color3.new(0, 0, 0)
+TextButton17.Text = "."
+TextButton17.TextColor3 = Color3.new(0, 0, 0)
+TextButton17.TextSize = 14
+TextButton17.FontFace = Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal)
+TextButton17.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+
+local ImageLabel2 = Instance.new("ImageLabel")
+ImageLabel2.Name = "ImageLabel"
+ImageLabel2.Position = UDim2.new(0.116053, 0, 0.0293399, 0)
+ImageLabel2.Size = UDim2.new(0, 84, 0, 78)
+ImageLabel2.BackgroundColor3 = Color3.new(1, 1, 1)
+ImageLabel2.BorderSizePixel = 0
+ImageLabel2.BorderColor3 = Color3.new(0, 0, 0)
+ImageLabel2.Image = "rbxassetid://117078130894295"
+ImageLabel2.ImageColor3 = Color3.new(0.960784, 1, 0.25098)
+ImageLabel2.Parent = TextButton17
+
+local UICorner30 = Instance.new("UICorner")
+UICorner30.Name = "UICorner"
+UICorner30.CornerRadius = UDim.new(0, 20)
+UICorner30.Parent = ImageLabel2
+
+local ClickDetector2 = Instance.new("ClickDetector")
+ClickDetector2.Name = "ClickDetector"
+
+ClickDetector2.Parent = ImageLabel2
+
+local UICorner31 = Instance.new("UICorner")
+UICorner31.Name = "UICorner"
+UICorner31.CornerRadius = UDim.new(0, 20)
+UICorner31.Parent = TextButton17
+
